@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak &amp; Konsultasi Proyek — Fabulana</title>
+  <meta
+    name="description"
+    content="Konsultasikan rencana pembangunan rumah, proyek perumahan, atau pembuatan kolam renang Anda langsung dengan tim Bumi Tirta Konstruksi melalui WhatsApp."
+  />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand" aria-label="Beranda Bumi Tirta Konstruksi">
+        <img src="assets/icons/logo.svg" alt="Logo Bumi Tirta Konstruksi" class="brand__logo" />
+        <div class="brand__text">
+          <span class="brand__name">Fabulana</span>
+          <span class="brand__sub">Hunian &amp; Kolam Renang</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" aria-label="Navigasi Utama">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Beranda</a></li>
+          <li><a href="index.html#tentang" class="nav-link">Tentang Kami</a></li>
+          <li><a href="perumahan.html" class="nav-link">Perumahan</a></li>
+          <li><a href="kolam-renang.html" class="nav-link">Kolam Renang</a></li>
+          <li><a href="index.html#portofolio" class="nav-link">Portofolio</a></li>
+          <li><a href="kontak.html" class="nav-link is-active">Kontak</a></li>
+        </ul>
+        <a href="#" class="btn btn--sand nav-cta" data-wa-service="general">
+          Konsultasi Sekarang
+        </a>
+      </nav>
+
+      <button type="button" class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HEADER BANNER KONTAK -->
+    <section class="hero hero--compact">
+      <img
+        src="assets/images/hero-home.jpg"
+        alt="Arsitektur hunian modern Bumi Tirta Konstruksi"
+        class="hero__bg"
+        style="opacity: 0.28;"
+      />
+      <div class="hero__overlay"></div>
+      <div class="hero__pattern"></div>
+
+      <div class="container hero__content">
+        <nav class="breadcrumb reveal" aria-label="Breadcrumb">
+          <a href="index.html">Beranda</a>
+          <span aria-hidden="true">/</span>
+          <span>Kontak &amp; Konsultasi</span>
+        </nav>
+        <div class="reveal">
+          <span class="hero__badge">Konsultasi Proyek &amp; Survei Lokasi</span>
+          <h1 class="hero__title" style="margin-bottom: 14px;">
+            Diskusikan Kebutuhan Proyek Anda Bersama Tim Kami
+          </h1>
+          <p class="hero__desc" style="margin-bottom: 0;">
+            Lengkapi formulir di bawah ini untuk menyusun ringkasan proyek dan
+            mengirimkannya langsung ke WhatsApp resmi kami guna penjadwalan survei
+            atau estimasi anggaran.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORM KONSULTASI & INFO KONTAK -->
+    <section class="section">
+      <div class="container contact-grid">
+        <!-- Formulir Konsultasi Otomatis ke WhatsApp -->
+        <div class="contact-form-card reveal">
+          <span class="eyebrow">Formulir Konsultasi</span>
+          <h2 style="font-size: 1.75rem; margin-bottom: 8px;">
+            Kirim Detail Rencana Proyek
+          </h2>
+          <p style="color: var(--color-charcoal-soft); margin-bottom: 28px;">
+            Data Anda akan langsung diformat menjadi pesan WhatsApp yang rapi tanpa
+            perlu registrasi akun.
+          </p>
+
+          <form id="consultation-form" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="client-name" class="form-label">
+                  Nama Lengkap <span>*</span>
+                </label>
+                <input
+                  type="text"
+                  id="client-name"
+                  name="name"
+                  class="form-control"
+                  placeholder="Contoh: Budi Santoso"
+                  required
+                />
+                <span class="form-error" data-error-for="client-name"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="client-whatsapp" class="form-label">
+                  Nomor WhatsApp <span>*</span>
+                </label>
+                <input
+                  type="tel"
+                  id="client-whatsapp"
+                  name="whatsapp"
+                  class="form-control"
+                  placeholder="Contoh: 081234567890"
+                  required
+                />
+                <span class="form-error" data-error-for="client-whatsapp"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="project-service" class="form-label">
+                  Pilihan Layanan <span>*</span>
+                </label>
+                <select id="project-service" name="service" class="form-control" required>
+                  <option value="">-- Pilih Layanan --</option>
+                  <option value="Perumahan">Perumahan (Bangun / Renovasi Rumah)</option>
+                  <option value="Kolam Renang">Kolam Renang (Buat / Renovasi Kolam)</option>
+                </select>
+                <span class="form-error" data-error-for="project-service"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="project-location" class="form-label">
+                  Lokasi Proyek <span>*</span>
+                </label>
+                <input
+                  type="text"
+                  id="project-location"
+                  name="location"
+                  class="form-control"
+                  placeholder="Contoh: Kemang, Jakarta Selatan"
+                  required
+                />
+                <span class="form-error" data-error-for="project-location"></span>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label for="project-detail" class="form-label">
+                  Deskripsi Kebutuhan Proyek <span>*</span>
+                </label>
+                <textarea
+                  id="project-detail"
+                  name="detail"
+                  class="form-control"
+                  placeholder="Jelaskan rencana Anda, misalnya perkiraan luas tanah/kolam, jumlah lantai, konsep desain, atau target waktu pengerjaan..."
+                  required
+                ></textarea>
+                <span class="form-error" data-error-for="project-detail"></span>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn--primary" style="width: 100%; margin-top: 8px;">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM17.91 16.06C17.66 16.76 16.47 17.39 15.9 17.47C15.39 17.55 14.74 17.58 14.03 17.35C13.6 17.21 13.05 17.03 12.35 16.73C9.4 15.46 7.47 12.5 7.32 12.3C7.17 12.1 6.12 10.7 6.12 9.25C6.12 7.8 6.88 7.09 7.15 6.8C7.42 6.5 7.74 6.43 7.94 6.43C8.14 6.43 8.33 6.43 8.5 6.44C8.68 6.45 8.92 6.37 9.16 6.94C9.4 7.53 9.99 8.98 10.06 9.13C10.14 9.28 10.19 9.46 10.09 9.66C9.99 9.86 9.94 9.98 9.79 10.15C9.64 10.33 9.48 10.54 9.35 10.67C9.2 10.82 9.05 10.98 9.22 11.27C9.39 11.57 9.98 12.53 10.86 13.31C11.99 14.32 12.94 14.63 13.24 14.78C13.54 14.93 13.71 14.9 13.88 14.7C14.06 14.5 14.62 13.84 14.82 13.54C15.02 13.25 15.22 13.3 15.49 13.4C15.76 13.5 17.21 14.21 17.51 14.36C17.81 14.51 18.01 14.58 18.08 14.7C18.16 14.83 18.16 15.36 17.91 16.06Z"/>
+              </svg>
+              Kirim Melalui WhatsApp
+            </button>
+
+            <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <!-- Informasi Kontak Langsung -->
+        <aside class="contact-info-stack reveal">
+          <div class="info-card info-card--forest">
+            <h3 style="font-size: 1.28rem; margin-bottom: 8px;">Konsultasi Cepat</h3>
+            <p style="font-size: 0.92rem; color: rgba(247, 246, 242, 0.8);">
+              Ingin langsung berbicara dengan koordinator proyek kami? Klik salah
+              satu kanal di bawah ini.
+            </p>
+
+            <div class="info-card__row">
+              <span class="info-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2Z"/>
+                </svg>
+              </span>
+              <div>
+                <div class="info-card__label">WhatsApp Resmi</div>
+                <a href="#" class="info-card__value" data-wa-service="general" style="color: var(--color-white);">
+                  +62 812-3456-7890
+                </a>
+              </div>
+            </div>
+
+            <div class="info-card__row">
+              <span class="info-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="M22 6l-10 7L2 6" />
+                </svg>
+              </span>
+              <div>
+                <div class="info-card__label">Email Proyek</div>
+                <a href="mailto:konsultasi@bumitirtakonstruksi.id" class="info-card__value" style="color: var(--color-white);">
+                  konsultasi@fabulana.id
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <h3 style="font-size: 1.15rem; margin-bottom: 4px;">Kantor &amp; Area Layanan</h3>
+
+            <div class="info-card__row">
+              <span class="info-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z" />
+                  <circle cx="12" cy="11" r="2.2" />
+                </svg>
+              </span>
+              <div>
+                <div class="info-card__label">Alamat Kantor</div>
+                <div class="info-card__value">
+                  Jl. Kemang Raya No. 48, Jakarta Selatan, DKI Jakarta 12730
+                </div>
+              </div>
+            </div>
+
+            <div class="info-card__row">
+              <span class="info-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" stroke-linecap="round" />
+                </svg>
+              </span>
+              <div>
+                <div class="info-card__label">Jam Operasional</div>
+                <div class="info-card__value">Senin – Sabtu, 08.00 – 17.00 WIB</div>
+              </div>
+            </div>
+
+            <div class="info-card__row">
+              <span class="info-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" />
+                  <circle cx="12" cy="12" r="9" />
+                </svg>
+              </span>
+              <div>
+                <div class="info-card__label">Cakupan Proyek</div>
+                <div class="info-card__value">Jabodetabek, Bandung, Bali &amp; Sekitarnya</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="brand">
+            <img src="assets/icons/logo.svg" alt="Logo Bumi Tirta Konstruksi" class="brand__logo" />
+            <div class="brand__text">
+              <span class="brand__name">Fabulana</span>
+              <span class="brand__sub">Hunian &amp; Kolam Renang</span>
+            </div>
+          </a>
+          <p class="footer__desc">
+            Kontraktor profesional untuk jasa pembangunan rumah, renovasi hunian,
+            pengembangan perumahan, serta konstruksi kolam renang bergaransi.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer__heading">Navigasi</h3>
+          <ul class="footer__links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="index.html#tentang">Tentang Kami</a></li>
+            <li><a href="index.html#portofolio">Portofolio</a></li>
+            <li><a href="perumahan.html">Layanan Perumahan</a></li>
+            <li><a href="kolam-renang.html">Layanan Kolam Renang</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer__heading">Layanan Kami</h3>
+          <ul class="footer__links">
+            <li><a href="perumahan.html">Pembangunan Rumah Baru</a></li>
+            <li><a href="perumahan.html">Renovasi &amp; Desain Rumah</a></li>
+            <li><a href="perumahan.html">Proyek Perumahan</a></li>
+            <li><a href="kolam-renang.html">Pembuatan Kolam Renang</a></li>
+            <li><a href="kolam-renang.html">Filtrasi &amp; Renovasi Kolam</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer__heading">Hubungi Kami</h3>
+          <ul class="footer__contact">
+            <li>Jl. Kemang Raya No. 48, Jakarta Selatan, DKI Jakarta 12730</li>
+            <li><a href="#" data-wa-service="general">WhatsApp: +62 812-3456-7890</a></li>
+            <li><a href="mailto:konsultasi@bumitirtakonstruksi.id">konsultasi@fabulana.id</a></li>
+            <li>
+              <a href="https://instagram.com/bumitirta.konstruksi" target="_blank" rel="noopener noreferrer">
+                Instagram: @fabulana
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Fabulana. Seluruh Hak Cipta Dilindungi.</p>
+        <p>Konstruksi Perumahan &amp; Kolam Renang Profesional</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING ACTIONS -->
+  <div class="floating-actions">
+    <button type="button" id="back-to-top" class="back-to-top" aria-label="Kembali ke atas">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 19V5M5 12l7-7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </button>
+    <a href="#" class="wa-float" data-wa-service="general" aria-label="Konsultasi melalui WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM17.91 16.06C17.66 16.76 16.47 17.39 15.9 17.47C15.39 17.55 14.74 17.58 14.03 17.35C13.6 17.21 13.05 17.03 12.35 16.73C9.4 15.46 7.47 12.5 7.32 12.3C7.17 12.1 6.12 10.7 6.12 9.25C6.12 7.8 6.88 7.09 7.15 6.8C7.42 6.5 7.74 6.43 7.94 6.43C8.14 6.43 8.33 6.43 8.5 6.44C8.68 6.45 8.92 6.37 9.16 6.94C9.4 7.53 9.99 8.98 10.06 9.13C10.14 9.28 10.19 9.46 10.09 9.66C9.99 9.86 9.94 9.98 9.79 10.15C9.64 10.33 9.48 10.54 9.35 10.67C9.2 10.82 9.05 10.98 9.22 11.27C9.39 11.57 9.98 12.53 10.86 13.31C11.99 14.32 12.94 14.63 13.24 14.78C13.54 14.93 13.71 14.9 13.88 14.7C14.06 14.5 14.62 13.84 14.82 13.54C15.02 13.25 15.22 13.3 15.49 13.4C15.76 13.5 17.21 14.21 17.51 14.36C17.81 14.51 18.01 14.58 18.08 14.7C18.16 14.83 18.16 15.36 17.91 16.06Z"/>
+      </svg>
+      <span class="wa-float__label">Konsultasi WhatsApp</span>
+    </a>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
